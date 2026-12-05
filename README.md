@@ -11,6 +11,10 @@ This project investigates patient-specific detection of epileptic seizures from 
 
 The study uses 13 seizure recordings from one patient in the SWEC-ETHZ iEEG database. It compares conventional machine learning with a simple weighted combination of signal energy and coastline (waveform length), followed by thresholding.
 
+## Bachelor Report
+
+Read the full Bachelor project report -> (GUARDIA_MARTE_Bianco_Charly_Projet_de__Bachelor.pdf)
+
 ## Methodology
 
 ```mermaid
